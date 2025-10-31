@@ -1,0 +1,24 @@
+{
+  "dataAtendimento": "2025-10-31",
+  "supervisorGPS": "Ozias",
+  "responsavelArea": {
+    "nome": "TESTE TESTE",
+    "cracha": "12345678"
+  },
+  "equipes": [
+    {
+      "id": "equipe-1",
+      "motorista": "WARLISON ABREU",
+      "operadores": [
+        "JOSE ROBERTO",
+        "ELIAS SILVA"
+      ],
+      "equipamento": "EGC-2978",
+      "area": "ACIARIA 1",
+      "atividade": {
+        "equipamentoLimpo": "SISTEMA OG",
+        "status": "Concluído"
+      }
+    }
+  ]
+}
