@@ -1,0 +1,24 @@
+{
+  "dataAtendimento": "2025-10-31",
+  "supervisorGPS": "Ozias",
+  "responsavelArea": {
+    "nome": "Warlison Teste",
+    "cracha": "123456"
+  },
+  "equipes": [
+    {
+      "motorista": "JOAO",
+      "operadores": [
+        "LUCAS",
+        "PEDRO"
+      ],
+      "equipamento": "EGC-2978",
+      "area": "ACIARIA 1",
+      "atividade": {
+        "equipamentoLimpo": "SISTEMA OG",
+        "status": "Concluído"
+      }
+    }
+  ],
+  "dataCriacao": "2025-10-31T12:59:19.507Z"
+}
